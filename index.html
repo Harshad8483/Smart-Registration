@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Parking Pass</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  🚗 Smart Parking Pass System
+</div>
+
+<div class="container">
+
+  <!-- Registration Page -->
+  <div id="register">
+    <h2>Register for Parking Pass</h2>
+
+    <input id="name" placeholder="Full Name">
+    <input id="vehicle" placeholder="Vehicle Number (MH12AB1234)">
+    <input id="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Create Password">
+
+    <div class="strength" id="strength"></div>
+    <p id="error"></p>
+
+    <button onclick="generatePass()">Generate Pass</button>
+  </div>
+
+  <!-- Parking Pass Page -->
+  <div id="pass" style="display:none;">
+    <h2>Parking Pass Generated 🎉</h2>
+    <div class="card">
+      <p id="passData"></p>
+    </div>
+    <button onclick="goBack()">Register Another</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
